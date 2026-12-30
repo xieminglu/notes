@@ -224,7 +224,6 @@ plugins:
       links:
         GitHub: https://github.com/jackyzha0/quartz
         Discord Community: https://discord.gg/cRFFHYye7t
-    options:
       message: '本站由<a href="https://www.maoziyun.com" target="_blank" rel="noopener">帽子云</a>提供加速和托管服务'
     layout:
       position: footer
